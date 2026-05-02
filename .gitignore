@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+newenv/
+
+# Old / unused files
+tokenizer.pkl
+model.keras
+
+# Dataset (optional)
+qoute_dataset.csv
